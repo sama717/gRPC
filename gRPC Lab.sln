@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI.FleetPulse.OrderService", "ITI.FleetPulse.OrderService\ITI.FleetPulse.OrderService.csproj", "{4982CE53-6CCE-45F3-BC59-10B412233D4A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI.FleetPulse.ConsoleClient", "ITI.FleetPulse.ConsoleClient\ITI.FleetPulse.ConsoleClient.csproj", "{24FB2E4A-7ED0-440F-876B-1880E867C085}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI.FleetPulse.Shared", "ITI.FleetPulse.Shared\ITI.FleetPulse.Shared.csproj", "{2914DA3C-C609-4934-9A96-171B579113D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI.FleetPulse.VehicleService", "ITI.FleetPulse.VehicleService\ITI.FleetPulse.VehicleService.csproj", "{AA5779E7-B44B-4E51-B7BE-ED111839B5F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI.FleetPulse.ApiGateway", "ITI.FleetPulse.ApiGateway\ITI.FleetPulse.ApiGateway.csproj", "{830F947D-14E1-41AF-88F5-AC7ABF13C431}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4982CE53-6CCE-45F3-BC59-10B412233D4A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4982CE53-6CCE-45F3-BC59-10B412233D4A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4982CE53-6CCE-45F3-BC59-10B412233D4A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4982CE53-6CCE-45F3-BC59-10B412233D4A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{24FB2E4A-7ED0-440F-876B-1880E867C085}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{24FB2E4A-7ED0-440F-876B-1880E867C085}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{24FB2E4A-7ED0-440F-876B-1880E867C085}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{24FB2E4A-7ED0-440F-876B-1880E867C085}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2914DA3C-C609-4934-9A96-171B579113D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2914DA3C-C609-4934-9A96-171B579113D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2914DA3C-C609-4934-9A96-171B579113D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2914DA3C-C609-4934-9A96-171B579113D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA5779E7-B44B-4E51-B7BE-ED111839B5F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA5779E7-B44B-4E51-B7BE-ED111839B5F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA5779E7-B44B-4E51-B7BE-ED111839B5F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA5779E7-B44B-4E51-B7BE-ED111839B5F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{830F947D-14E1-41AF-88F5-AC7ABF13C431}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{830F947D-14E1-41AF-88F5-AC7ABF13C431}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{830F947D-14E1-41AF-88F5-AC7ABF13C431}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{830F947D-14E1-41AF-88F5-AC7ABF13C431}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

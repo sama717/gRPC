@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+option csharp_namespace = "ITI.FleetPulse.Shared.Protos";
+
+package fleetpulse.vehicle;
+
+enum VehicleType {
+  VEHICLE_TYPE_UNKNOWN = 0;
+  VEHICLE_TYPE_VAN = 1;
+  VEHICLE_TYPE_TRUCK = 2;
+  VEHICLE_TYPE_MOTORBIKE = 3;
+}
+
+message Vehicle {
+  string vehicle_id = 1;
+  string plate_number = 2;
+  VehicleType vehicle_type = 3;
+  double capacity_kg = 4;
+  bool is_active = 5;
+}
+
+message RegisterVehicleRequest {
+  string plate_number = 1;
+  VehicleType vehicle_type = 2;
+  float capacity_kg = 3;
+}
+
+message GetVehicleRequest {
+  string vehicle_id = 1;
+}
+
+message VehicleReply {
+  Vehicle vehicle = 1;
+}
+
+service VehicleOperationsService {
+  rpc RegisterVehicle (RegisterVehicleRequest) returns (VehicleReply);
+  rpc GetVehicle (GetVehicleRequest) returns (VehicleReply);
+}

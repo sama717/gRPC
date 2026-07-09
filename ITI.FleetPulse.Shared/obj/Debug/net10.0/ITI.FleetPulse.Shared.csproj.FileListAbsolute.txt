@@ -1,0 +1,12 @@
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/bin/Debug/net10.0/ITI.FleetPulse.Shared.deps.json
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/bin/Debug/net10.0/ITI.FleetPulse.Shared.dll
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/bin/Debug/net10.0/ITI.FleetPulse.Shared.pdb
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.AssemblyInfoInputs.cache
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.AssemblyInfo.cs
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.csproj.CoreCompileInputs.cache
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.dll
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/refint/ITI.FleetPulse.Shared.dll
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.pdb
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ref/ITI.FleetPulse.Shared.dll
+/Users/samafarag/RiderProjects/gRPC Lab/ITI.FleetPulse.Shared/obj/Debug/net10.0/ITI.FleetPulse.Shared.csproj.AssemblyReference.cache
